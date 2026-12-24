@@ -1,0 +1,91 @@
+import Foundation
+let stamp = ISO8601DateFormatter().date(from:"2026-12-23T18:00:00Z")!
+struct Session { var simulated:Bool }
+struct Manager { var sessions=[Session(simulated:true),Session(simulated:false)];var nights=[Night()] }
+struct Night {var end=stamp;var complete=true;var sleep=986.0; var analyzed=990.0}
+struct SavedRestReport {
+    var simulated=false;var analyzedSeconds=1.0;var recordingEnd=stamp;var estimatedSleep=2.0
+    static func decode(_ json:String)->[Self] { [] }
+}
+struct Entry {
+    var comfort:Int?=1;var energy:Int?=2;var mood:Int?=3;var pain:Int?=4
+    var contexts=["CONTEXT_TAG"];var note="NOTE_TAG"
+}
+struct Journal {
+    var data=Target(); struct Target { var prescribedMinutes:Int?=nil }
+    func confirmedWear(on day:Date)->Double? { day==stamp ? 614 : nil }
+    func checkIn(for day:Date)->Entry? {day==stamp ? Entry() : nil}
+}
+struct Automatic {
+    var enabled=true
+    struct Day {var steps:Int?=729,exerciseMinutes:Int?=7,distanceMeters:Int?=555;var sleepSeconds:Double?=412}
+    var metrics=Day()
+    func day(_ d:Date)->Day? { d==stamp ? metrics : nil }
+}
+struct DailyLifestyleSummary {
+    var classifiedSeconds=0.0,movementSeconds=4.0,sittingSeconds=10.0
+    init(date:Date,sessions:[Session]) {
+        precondition(sessions.count==1 && !sessions[0].simulated)
+        if date==stamp { classifiedSeconds=935 }
+    }
+}
+func lifestyleTime(_ v: Double)->String { "D"+String(Int(v))+"X" }
+func healthSteps(_ v:Int?)->String { "S"+String(v ?? -1)+"X" }
+func healthExercise(_ v:Int?)->String { String(v ?? -1) }
+func healthDistance(_ v:Int?)->String { String(v ?? -1) }
+struct Exercises {var state=ExerciseState()}
+struct MockView {
+    var journal=Journal(),automatic=Automatic(),manager=Manager(),exercises=Exercises()
+    var endDate=stamp,includeNames=false,sleepJSON="[]"
+    var selected:Set<VisitField>=[]
+    // ASSEMBLE
+    func snapshot()->String {assemble()?.text ?? ""}
+}
+@main struct Main {
+    static func main() {
+        var view=MockView()
+        precondition(view.exercises.state.record(at:stamp,completed:false,brace:.off,comfort:nil))
+        let set=DetectedSet(id:UUID(),day:ExerciseDay.key(stamp),name:"MOVEMENT_TAG",last:stamp,reps:8,reviewedReps:7)
+        precondition(view.exercises.state.log.upsert(set,at:stamp))
+        let markers:[VisitField:String]=[.sessions:"0 completed, 1 stopped early",.estimates:"7 reps (corrected)",.brace:"D614X",.activity:"D935X",.sleep:"D986X",.health:"S729X",.healthSleep:"D412X",.comfort:"1/5",.energy:"2/5",.mood:"3/5",.pain:"4/10",.notes:"NOTE_TAG",.contexts:"CONTEXT_TAG"]
+        var tested=0
+        let fields=VisitField.allCases
+        for names in [false,true] {
+            view.includeNames=names
+            for mask in 0..<(1<<fields.count) {
+                view.selected=Set(fields.indices.filter{mask & (1 << $0) != 0}.map{fields[$0]})
+                let text=view.snapshot()
+                for (field,marker) in markers {
+                    precondition(text.contains(marker)==view.selected.contains(field),"field \(field)")
+                }
+                precondition(text.contains("MOVEMENT_TAG")==((names && view.selected.contains(.estimates))))
+                tested+=1
+            }
+        }
+        print("assemble() mask/name fixtures",tested,"with 13 fields OK, including simulated-session exclusion")
+        view.selected=[.health]
+        view.automatic.metrics = .init(steps:nil,exerciseMinutes:nil,distanceMeters:nil,sleepSeconds:nil)
+        precondition(view.snapshot().isEmpty)
+        view.automatic.metrics.sleepSeconds=3600
+        precondition(view.snapshot().isEmpty)
+        view.selected=[.healthSleep]
+        precondition(!view.snapshot().isEmpty)
+        view.automatic.metrics.steps=0
+        view.selected=[.health]
+        precondition(view.snapshot().contains("S0X"))
+        print("PASS: omitted all-missing and sleep-only movement rows, preserved zero.")
+        view.automatic.enabled=false
+        view.selected=[.health,.healthSleep]
+        precondition(view.snapshot().isEmpty)
+        print("health disabled, health only empty:",view.snapshot().isEmpty)
+        view.selected=[.brace]
+        view.endDate=stamp-30*86400
+        print("historical week empty without goal:",view.snapshot().isEmpty)
+        view.journal.data.prescribedMinutes=600
+        print("same empty historical week with present-day target:")
+        precondition(view.snapshot().isEmpty)
+        view.endDate=stamp
+        precondition(view.snapshot().contains("D614X") && !view.snapshot().contains("D36000X"))
+        print("PASS: empty history and confirmed wear only.")
+    }
+}

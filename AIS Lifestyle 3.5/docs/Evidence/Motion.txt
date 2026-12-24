@@ -1,0 +1,29 @@
+PASS: pause discards pending matches and partial cycles, preserving templates.
+PASS: 100 synthetic reps, 50 + 50. Rejection, interruptions, rest and learning checks passed.
+gap start=0 actual=0.2000000000000000 event=0
+gap start=1000 actual=0.2000000000000455 event=0
+gap start=10000 actual=0.2000000000007276 event=0
+axis=0 deg, four credited in 39/42 runs
+axis=5 deg, four credited in 38/42 runs
+axis=10 deg, four credited in 36/42 runs
+axis=15 deg, four credited in 25/42 runs
+axis=20 deg, four credited in 1/42 runs
+axis=25 deg, four credited in 0/42 runs
+axis=30 deg, four credited in 0/42 runs
+axis=35 deg, four credited in 0/42 runs
+axis=40 deg, four credited in 0/42 runs
+axis=45 deg, four credited in 0/42 runs
+sensitivity runs=420 all_four=139 none=281 partial=0
+training sets accepted=21, did not fully recognize third trajectory=0
+roughly 21.96 s between matched cycles: reps=2
+roughly 22.04 s between matched cycles: reps=0
+PASS: calibration, 200 ms boundary, capacity and ambiguous profiles.
+Development grid
+replay miss: axis=19 amp=1.00 seconds=2.5 example=3 credited=0/4
+replay miss: axis=19 amp=1.00 seconds=3.5 example=3 credited=0/4
+transfer triples=465 learned=277 all_three_replayed=275 failed_groups=2 misses_by_example=0,0,2
+narrow=20 unflagged_misses=0
+Second grid
+transfer triples=240 learned=144 all_three_replayed=144 failed_groups=0 misses_by_example=0,0,0
+narrow=8 unflagged_misses=0
+PASS: pair cutoff +/-1 microsecond, exact score and separation predicates.

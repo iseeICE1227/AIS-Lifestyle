@@ -1,0 +1,65 @@
+good-restart 2 issued true restoredRows 0 pending false warning false problem false
+good-restart 257 issued true restoredRows 0 pending true warning true problem false
+durable-restart 2 issued true restoredRows 0 pending false warning true problem false
+durable-restart 257 issued true restoredRows 0 pending false warning true problem false
+durable-edit-restart 2 issued true restoredRows 0 pending true warning true problem false
+durable-edit-restart 257 issued true restoredRows 0 pending true warning true problem false
+loss-resume 2 issued true restoredRows 0 pending false warning true problem true
+loss-resume 257 issued true restoredRows 0 pending false warning true problem true
+loss-restart 2 issued true restoredRows 0 pending false warning true problem false
+loss-restart 257 issued true restoredRows 0 pending false warning true problem false
+loss-edit-resume 2 issued true restoredRows 0 pending true warning true problem false
+loss-edit-resume 257 issued true restoredRows 0 pending true warning true problem false
+loss-edit-restart 2 issued true restoredRows 0 pending true warning true problem false
+loss-edit-restart 257 issued true restoredRows 0 pending true warning true problem false
+PASS: corrected histories converged after redelivery and any required review.
+E01 0 unauthorized returns out of 14 scenarios
+PASS: interrupted branch review survived a second failure. Stale approval refused. Receipt contained only revision metadata.
+PASS: true successor advanced automatically. Post-commit receipt cleanup is idempotent.
+PASS: unreadable intent blocked replacement until the storage issue was resolved.
+PASS: blocked receipt path forced a durable comparison checkpoint in the main store.
+PASS: launch protection survived duplicate, metadata change and restart. Reviewed edits resumed live sync. Pure deletion propagated.
+cycles 2 end_ms 0 saved 0 prior UI Tracking movement stop text No set saved. Two complete matches are needed. You can leave it here. No need to repeat.
+cycles 2 end_ms 80 saved 0 prior UI Tracking movement stop text No set saved. Two complete matches are needed. You can leave it here. No need to repeat.
+cycles 2 end_ms 160 saved 2 prior UI Tracking movement stop text 2 estimated reps saved automatically.
+cycles 2 end_ms 200 saved 2 prior UI Listening for movement stop text 2 estimated reps saved automatically.
+cycles 2 end_ms 680 saved 2 prior UI Listening for movement stop text 2 estimated reps saved automatically.
+cycles 6 end_ms 0 saved 5 prior UI Tracking movement stop text 5 estimated reps saved. You can review your count or leave it as it is. No need to repeat.
+cycles 6 end_ms 80 saved 5 prior UI Tracking movement stop text 5 estimated reps saved. You can review your count or leave it as it is. No need to repeat.
+cycles 6 end_ms 160 saved 6 prior UI Tracking movement stop text 6 estimated reps saved automatically.
+cycles 6 end_ms 200 saved 6 prior UI Listening for movement stop text 6 estimated reps saved automatically.
+cycles 6 end_ms 680 saved 6 prior UI Listening for movement stop text 6 estimated reps saved automatically.
+Finish set 2 end_ms 0 saved 2
+Finish set 2 end_ms 80 saved 2
+Finish set 2 end_ms 160 saved 2
+Finish set 2 end_ms 200 saved 2
+Finish set 2 end_ms 680 saved 2
+Finish set 6 end_ms 0 saved 6
+Finish set 6 end_ms 80 saved 6
+Finish set 6 end_ms 160 saved 6
+Finish set 6 end_ms 200 saved 6
+Finish set 6 end_ms 680 saved 6
+PASS: single match, immediate cancellation, missing samples, late sample and half-cycle saved no new reps.
+Retained subsets and deadline 256 stale and unverified additions refused 255 multi-day period erasure 256
+normal 12 phone initially reported problem 0 returned rows 0 eventual correction 12
+primary 12 phone initially reported problem 12 returned rows 0 eventual correction 12
+receipt 12 phone initially reported problem 12 returned rows 0 eventual correction 12
+both 12 phone initially reported problem 12 returned rows 0 eventual correction 12
+E01 restored set cases 0
+1 now final counts [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] full 0 of 11
+1 finish final counts [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] full 0 of 11
+1 cancel final counts [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] full 0 of 11
+2 now final counts [0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2] full 4 of 11
+2 finish final counts [0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2] full 8 of 11
+2 cancel final counts [0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2] full 4 of 11
+6 now final counts [5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6] full 4 of 11
+6 finish final counts [5, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6] full 9 of 11
+6 cancel final counts [5, 5, 5, 5, 5, 5, 5, 6, 6, 6, 6] full 4 of 11
+No row yet text implies save 0
+PASS: all 48 histories converged. 99 ending trials checked. No empty save claims.
+first.csv 288 corrected, 0 obsolete writes, 12 previous failures held for review
+tagged.csv 288 corrected, 0 obsolete writes, 12 previous failures held for review
+callback same verified Watch run, all six routine updates automatic
+resume same verified Watch run, all six routine updates automatic
+50 uncertain changes held. 10 removal-only updates applied. All 72 histories converged.
+48 zone and calendar privacy cases passed, including stale edits and hidden-day erasure.

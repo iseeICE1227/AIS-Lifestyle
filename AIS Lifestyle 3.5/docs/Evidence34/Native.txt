@@ -1,0 +1,2 @@
+Full Xcode with iOS and watchOS SDKs is required. Check xcode-select -p.
+exit 2

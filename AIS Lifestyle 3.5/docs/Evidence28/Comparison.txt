@@ -1,0 +1,24 @@
+Detector 2.7
+Development grid
+replay miss: axis=19 amp=1.00 seconds=2.5 example=3 credited=0/4
+replay miss: axis=19 amp=1.00 seconds=3.5 example=3 credited=0/4
+transfer triples=465 learned=277 all_three_replayed=275 failed_groups=2 misses_by_example=0,0,2
+narrow=20 unflagged_misses=0
+Second grid
+transfer triples=240 learned=144 all_three_replayed=144 failed_groups=0 misses_by_example=0,0,0
+narrow=8 unflagged_misses=0
+wrong: 1 25 25 1 1
+wrong: 1 25 30 1 1
+wrong: 1 25 35 1 1
+wrong: 1 30 25 1 1
+wrong: 1 30 30 1 1
+wrong: 1 30 35 1 1
+pair attempts=204 declined=48 replay groups=468 full=360 ambiguous or missed=102 wrong label=6 singleton credits=0
+Detector 2.8
+Development grid
+transfer triples=465 learned=277 all_three_replayed=277 failed_groups=0 misses_by_example=0,0,0
+narrow=20 unflagged_misses=0
+Second grid
+transfer triples=240 learned=144 all_three_replayed=144 failed_groups=0 misses_by_example=0,0,0
+narrow=8 unflagged_misses=0
+pair attempts=204 declined=92 replay groups=336 full=336 ambiguous or missed=0 wrong label=0 singleton credits=0

@@ -1,0 +1,20 @@
+AIS Lifestyle 2.8 (7) · AUD28-01 · 23 December 2026
+ProductName:		macOS
+ProductVersion:		27.3.1
+BuildVersion:		26C91
+Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+Target: arm64-apple-macosx27.3.0
+Apple clang version 21.0.0 (clang-2100.5.3.3)
+Target: arm64-apple-darwin27.3.0
+Python 3.9.6
+No physical pair. No full Xcode or Apple mobile SDKs in the selected toolchain.
+Supplement benchmark28.csv SHA-256
+01ee14003a5dac5f3931fbf30c44aa4d732134690cfb7c372af7fadbeb04416f
+Source archive 2.7 SHA-256
+74a233d1aa79350cee317ed993a46b0c2e33df969dce9e46ca64af5c3c1b3c12
+The macOS temporary backup flag was false. The iPhone backup metadata check and actual backup behavior need a device test.
+Additional type-check of selected SwiftUI views with macOS framework substitutes (not a native iOS/watchOS build)
+Checking IOS
+status 0
+Checking WATCH
+status 0

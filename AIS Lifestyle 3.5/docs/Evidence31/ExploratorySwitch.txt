@@ -1,0 +1,12 @@
+Assertion failed: (switched[0]<=(restSeconds==2 ? 9 : 27) && (fresh ? wrong[0]<=37 : wrong[0]==52)), function run, file Switch.c, line 119.
+Existing profiles
+added rest 2.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=52 switch credits in 9 trials, 9 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+added rest 0.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=52 switch credits in 9 trials, 9 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+New profiles
+added rest 2.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=37 switch credits in 10 trials, 10 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected

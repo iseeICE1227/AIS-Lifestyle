@@ -1,0 +1,2 @@
+Portable project inspection only. Run plutil and xcodebuild on macOS.
+PASS: paired project, embedded Watch, test scheme, version, 3 models, C bridge and 2 source manifests.

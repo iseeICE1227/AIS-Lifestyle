@@ -1,0 +1,60 @@
+# Xcode / macOS
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.p12
+*.key
+*.pem
+*.ipa
+*.xcarchive
+# Credentials and local settings
+.env
+.env.*
+*.local
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+# Raw data, private device exports and model outputs
+data/
+raw/
+datasets/
+wisdm-dataset/
+sleep-accel/
+private/
+private_data/
+reference_exports/
+local_models/
+candidate_results/
+*.mlmodel
+!/AIS Lifestyle/SleepClassifier.mlmodel
+!/AIS Lifestyle Watch App/ActivityClassifier.mlmodel
+!/AIS Lifestyle Watch App/ActivityClassifierAccel.mlmodel
+*.mlmodelc/
+*.mlpackage/
+*.csv
+!/docs/Audit26.csv
+*.csv.gz
+reference-*.csv
+features-*.csv
+AIS_activity_diagnostic_result.txt
+AIS_adaptation_result.txt
+AIS_adaptation_metrics.json
+# Review files explicitly before adding unignored aggregate outputs.
+
+!/docs/Audit27.csv
+!/docs/Audit28.csv
+!/docs/Audit29.csv
+!/docs/Evidence29/switch-*.csv
+
+!/docs/Audit30.csv
+!/docs/Evidence30/rotation-*.csv
+!/docs/Evidence30/switch-*.csv

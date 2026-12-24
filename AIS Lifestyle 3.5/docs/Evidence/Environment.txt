@@ -1,0 +1,9 @@
+Run AUD27-01 • 23 December 2026
+Linux x86_64
+cc (Debian 14.2.0-19) 14.2.0
+Python 3.12.16
+AddressSanitizer and UBSan enabled for Motion. Leak detection disabled under tracing.
+Swift, plutil, xcodebuild and Apple SDKs unavailable. No physical devices.
+Baseline ZIP SHA-256 4a0ec3f38f66a0ae5daad8b1d42d5bf00c739b7a55642e5f6e454dee4ea0572d
+Baseline26.txt uses the original 2.6 audit harness. All 19 reference checksums verified.
+Comparison.txt uses the new 465 and 240 triplet grids. No personal data supplied.

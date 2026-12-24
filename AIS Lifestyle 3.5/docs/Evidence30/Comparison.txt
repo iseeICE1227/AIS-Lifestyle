@@ -1,0 +1,111 @@
+Detector 2.9
+Development grid
+transfer triples=465 learned=277 all_three_replayed=277 failed_groups=0 misses_by_example=0,0,0
+narrow=20 unflagged_misses=0
+Second grid
+transfer triples=240 learned=144 all_three_replayed=144 failed_groups=0 misses_by_example=0,0,0
+narrow=8 unflagged_misses=0
+pair attempts=204 declined=92 replay groups=336 full=336 ambiguous or missed=0 wrong label=0 singleton credits=0
+Existing profiles
+added rest 2.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=52 switch credits in 9 trials, 9 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+added rest 0.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=52 switch credits in 27 trials, 24 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+New profiles
+added rest 2.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=37 switch credits in 9 trials, 9 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+added rest 0.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=37 switch credits in 27 trials, 24 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+same-set added rest=0 s drift=0 deg full=50/50 missed reps=0/200
+same-set added rest=0 s drift=3 deg full=50/50 missed reps=0/200
+same-set added rest=0 s drift=6 deg full=50/50 missed reps=0/200
+same-set added rest=0 s drift=9 deg full=50/50 missed reps=0/200
+same-set added rest=0 s drift=12 deg full=50/50 missed reps=0/200
+same-set added rest=0 s drift=15 deg full=0/50 missed reps=100/200
+same-set added rest=0 s drift=18 deg full=0/50 missed reps=100/200
+same-set added rest=2 s drift=0 deg full=50/50 missed reps=0/200
+same-set added rest=2 s drift=3 deg full=50/50 missed reps=0/200
+same-set added rest=2 s drift=6 deg full=50/50 missed reps=0/200
+same-set added rest=2 s drift=9 deg full=0/50 missed reps=100/200
+same-set added rest=2 s drift=12 deg full=0/50 missed reps=100/200
+same-set added rest=2 s drift=15 deg full=0/50 missed reps=100/200
+same-set added rest=2 s drift=18 deg full=0/50 missed reps=100/200
+current calibration broad grid full=113/420 none=307/420
+A-C-A transitions 48/48, gradual drift to 12 degrees 48/48
+Detector 3.0
+Development grid
+transfer triples=465 learned=277 all_three_replayed=277 failed_groups=0 misses_by_example=0,0,0
+narrow=20 unflagged_misses=0
+Second grid
+transfer triples=240 learned=144 all_three_replayed=144 failed_groups=0 misses_by_example=0,0,0
+narrow=8 unflagged_misses=0
+pair attempts=204 declined=92 replay groups=336 full=336 ambiguous or missed=0 wrong label=0 singleton credits=0
+Existing profiles
+added rest 2.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=52 switch credits in 9 trials, 9 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+added rest 0.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=52 switch credits in 9 trials, 9 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+New profiles
+added rest 2.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=37 switch credits in 9 trials, 9 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+added rest 0.0 s, single label: selected full=306/306, declined combinations=92/204
+declined: trials=138 wrong start=37 switch credits in 9 trials, 9 configurations affected
+admitted: trials=168 wrong start=0 switch credits in 0 trials, 0 configurations affected
+same-set added rest=0 s drift=0 deg full=50/50 missed reps=0/200
+same-set added rest=0 s drift=3 deg full=50/50 missed reps=0/200
+same-set added rest=0 s drift=6 deg full=50/50 missed reps=0/200
+same-set added rest=0 s drift=9 deg full=0/50 missed reps=100/200
+same-set added rest=0 s drift=12 deg full=0/50 missed reps=100/200
+same-set added rest=0 s drift=15 deg full=0/50 missed reps=100/200
+same-set added rest=0 s drift=18 deg full=0/50 missed reps=100/200
+same-set added rest=2 s drift=0 deg full=50/50 missed reps=0/200
+same-set added rest=2 s drift=3 deg full=50/50 missed reps=0/200
+same-set added rest=2 s drift=6 deg full=50/50 missed reps=0/200
+same-set added rest=2 s drift=9 deg full=0/50 missed reps=100/200
+same-set added rest=2 s drift=12 deg full=0/50 missed reps=100/200
+same-set added rest=2 s drift=15 deg full=0/50 missed reps=100/200
+same-set added rest=2 s drift=18 deg full=0/50 missed reps=100/200
+current calibration broad grid full=113/420 none=307/420
+A-C-A transitions 48/48, gradual drift to 12 degrees 48/48
+PASS: 48 combined-mode holds stayed latched through further cycles and resumed after two fresh matches.
+3.0 paired traces 1872 outcome differences 0 single held while dual credited 0
+label count 1 nonzero offsets with A credit 576 of 1728
+offset 0 A credit by added rest [0, 480, 1120, 3200 ms] [36, 36, 36, 36] of 36
+offset 4 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 72, 72] of 72
+offset 8 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 72, 72] of 72
+offset 12 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+offset 16 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+offset 20 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+offset 24 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+label count 2 nonzero offsets with A credit 576 of 1728
+offset 0 A credit by added rest [0, 480, 1120, 3200 ms] [36, 36, 36, 36] of 36
+offset 4 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 72, 72] of 72
+offset 8 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 72, 72] of 72
+offset 12 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+offset 16 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+offset 20 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+offset 24 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+2.9 paired traces 1872 outcome differences 576 single held while dual credited 574
+label count 1 nonzero offsets with A credit 632 of 1728
+offset 0 A credit by added rest [0, 480, 1120, 3200 ms] [36, 36, 36, 36] of 36
+offset 4 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 72, 72] of 72
+offset 8 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 32, 24] of 72
+offset 12 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 0, 0] of 72
+offset 16 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+offset 20 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+offset 24 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72
+label count 2 nonzero offsets with A credit 1206 of 1728
+offset 0 A credit by added rest [0, 480, 1120, 3200 ms] [36, 36, 36, 36] of 36
+offset 4 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 72, 72] of 72
+offset 8 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 72, 72] of 72
+offset 12 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 72, 72] of 72
+offset 16 A credit by added rest [0, 480, 1120, 3200 ms] [72, 72, 72, 72] of 72
+offset 20 A credit by added rest [0, 480, 1120, 3200 ms] [14, 14, 14, 12] of 72
+offset 24 A credit by added rest [0, 480, 1120, 3200 ms] [0, 0, 0, 0] of 72

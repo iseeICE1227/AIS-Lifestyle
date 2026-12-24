@@ -1,0 +1,94 @@
+PASS: paired project, embedded Watch, test scheme, version, 3 models, C bridge and 2 source manifests.
+PASS: pause discards pending matches and partial cycles, preserving templates.
+PASS: 100 synthetic reps, 50 + 50. Rejection, interruptions, rest and learning checks passed.
+gap start=0 actual=0.2000000000000000 event=0
+gap start=1000 actual=0.2000000000000455 event=0
+gap start=10000 actual=0.2000000000007276 event=0
+axis=0 deg, four credited in 39/42 runs
+axis=5 deg, four credited in 38/42 runs
+axis=10 deg, four credited in 36/42 runs
+axis=15 deg, four credited in 25/42 runs
+axis=20 deg, four credited in 1/42 runs
+axis=25 deg, four credited in 0/42 runs
+axis=30 deg, four credited in 0/42 runs
+axis=35 deg, four credited in 0/42 runs
+axis=40 deg, four credited in 0/42 runs
+axis=45 deg, four credited in 0/42 runs
+sensitivity runs=420 all_four=139 none=281 partial=0
+training sets accepted=21, did not fully recognize third trajectory=0
+roughly 21.96 s between matched cycles: reps=2
+roughly 22.04 s between matched cycles: reps=0
+PASS: calibration, 200 ms boundary, capacity and ambiguous profiles.
+Development grid
+transfer triples=465 learned=277 all_three_replayed=277 failed_groups=0 misses_by_example=0,0,0
+narrow=20 unflagged_misses=0
+Second grid
+transfer triples=240 learned=144 all_three_replayed=144 failed_groups=0 misses_by_example=0,0,0
+narrow=8 unflagged_misses=0
+pair attempts=204 declined=92 replay groups=336 full=336 ambiguous or missed=0 wrong label=0 singleton credits=0
+PASS: metadata bounds, legacy template and competing profile guard.
+PASS: pair cutoff +/-1 microsecond, exact score and separation predicates.
+PASS: paired project, embedded Watch, test scheme, version, 3 models, C bridge and 2 source manifests.
+PASS: pause discards pending matches and partial cycles, preserving templates.
+PASS: 100 synthetic reps, 50 + 50. Rejection, interruptions, rest and learning checks passed.
+Config/WatchInfo.plist: OK
+AIS Lifestyle.xcodeproj/project.pbxproj: OK
+PASS: 104 exercise checks
+PASS: full-day quiet windows, overnight boundaries, pause and invalid inputs
+PASS: optional context, deletion, retention and private summary
+PASS: 8192 sharing combinations and fixed preview
+PASS: 2.4 migration, corrections, confirmation, undo, snapshot and goal separation
+growth [154, 4, 0]
+adult [154, 28, 13]
+pregnancy [222, 62, 26]
+postpartum [220, 80, 34]
+PASS: 4,608 settings. Nominal 750, frozen 174, robust 73.
+PASS: 2,250 signed margins, maximum absolute difference 5e-16
+PASS: 6 release checks including request expiry, revisions, anonymous exports, field masks, preference and file failures.
+macOS temporary folder backup exclusion: Optional(false)
+after period erase: period present false
+after stale same-day save from A: prior period present false
+after erase all: file exists false
+after stale delete today: prior private days restored 0
+PASS: injected backup failure blocked new data and allowed tag removal and erase-all.
+east day 2026-12-24 entries 1
+west day after one hour 2026-12-23 entries 1
+sensor only manual count nil
+expired correction success false sets retained 1
+capacity 160 72 bytes 35301 extra entry false
+opened 18:00 UTC, new local hour 15 prompt allowed false
+PASS: stale editor, removal, travel, expiry, correction and zone change.
+PASS: legacy consent is off on relaunch.
+PASS conflict requests 1 tap calls 0 status Plan changed today
+PASS positive requests 1 tap calls 0 status Below target at last check
+PASS missing requests 1 tap calls 0 status No session data at last check
+PASS met requests 1 tap calls 0 status Target logged at last check
+PASS offline requests 0 tap calls 0 status Waiting for a log update
+PASS timer requests 1 tap calls 0 status Waiting for a log update
+PASS motion requests 1 tap calls 0 status Waiting for a log update
+PASS pause-before requests 1 tap calls 0 status Waiting for a log update
+PASS pause-in-flight requests 1 tap calls 0 status Below target at last check
+PASS edited-before requests 1 tap calls 0 status Plan changed today
+PASS edited-in-flight requests 1 tap calls 0 status Below target at last check
+PASS pause-watch requests 1 tap calls 0 status Waiting for a log update
+PASS off requests 1 tap calls 0 status Check turned off
+PASS leave requests 1 tap calls 0 status Waiting for a log update
+PASS closed requests 1 tap calls 0 status No time left for a recheck
+opt-out attempted, write failure shown true still allowed false
+PASS write-failure requests 0 tap calls 0 status Waiting for a log update
+bytes 60000 target 0 warning true
+bytes 59999 target 2 warning false
+rollback offset seconds 86400.0 current local day 2026-12-24 cumulative tap calls 0
+rollback offset seconds 1800.0 current local day 2026-12-23 cumulative tap calls 0
+PASS rollback requests 2 tap calls 0 status Below target at last check
+after two valid replies and same-version context, warning persists false
+PASS bad-context requests 1 tap calls 0 status Below target at last check
+PASS late requests 1 tap calls 0 status Waiting for a log update
+assemble() mask/name fixtures 16384 with 13 fields OK, including simulated-session exclusion
+health disabled, health only empty: true
+historical week empty without goal: true
+same empty historical week with present-day target:
+PASS: empty history and confirmed wear only.
+PASS: regular journal stale save and stale brace edit
+PASS: Swift to C training, overlap, legacy selection, pause, stale callback, 2+1 same-ID count, disk, stop and forget.
+CLI checks finished. Native builds and device tests remain separate.

@@ -1,0 +1,2 @@
+PASS: pause discards pending matches and partial cycles, preserving templates.
+PASS: 100 synthetic reps, 50 + 50. Rejection, interruptions, rest and learning checks passed.

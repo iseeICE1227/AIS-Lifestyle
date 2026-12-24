@@ -1,0 +1,26 @@
+Detector 2.6
+Development grid
+replay miss: axis=16 amp=1.20 seconds=2.5 example=3 credited=0/4
+replay miss: axis=16 amp=1.20 seconds=3.5 example=3 credited=0/4
+replay miss: axis=17 amp=0.80 seconds=2.5 example=3 credited=0/4
+replay miss: axis=17 amp=0.80 seconds=3.5 example=3 credited=0/4
+replay miss: axis=17 amp=1.20 seconds=2.5 example=3 credited=0/4
+transfer triples=465 learned=332 all_three_replayed=275 failed_groups=57 misses_by_example=0,0,57
+narrow=0 unflagged_misses=57
+Second grid
+replay miss: axis=17 amp=1.15 seconds=2.3 example=3 credited=0/4
+replay miss: axis=17 amp=1.15 seconds=3.3 example=3 credited=0/4
+replay miss: axis=17 amp=1.15 seconds=3.8 example=3 credited=0/4
+replay miss: axis=19 amp=0.85 seconds=2.8 example=3 credited=0/4
+replay miss: axis=19 amp=0.85 seconds=3.3 example=3 credited=0/4
+transfer triples=240 learned=158 all_three_replayed=144 failed_groups=14 misses_by_example=0,0,14
+narrow=0 unflagged_misses=14
+Detector 2.7
+Development grid
+replay miss: axis=19 amp=1.00 seconds=2.5 example=3 credited=0/4
+replay miss: axis=19 amp=1.00 seconds=3.5 example=3 credited=0/4
+transfer triples=465 learned=277 all_three_replayed=275 failed_groups=2 misses_by_example=0,0,2
+narrow=20 unflagged_misses=0
+Second grid
+transfer triples=240 learned=144 all_three_replayed=144 failed_groups=0 misses_by_example=0,0,0
+narrow=8 unflagged_misses=0
